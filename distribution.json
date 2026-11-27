@@ -1,5 +1,12 @@
 {
   "version": "1.0.0",
+    "rss": "",
+  "discord": {
+    "clientId": "1086936373057040395",
+    "smallImageText": "MineLite",
+    "smallImageKey": "big"
+  },
+
   "servers": [
     {
       "id": "minelite-26.3",
