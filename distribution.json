@@ -1,0 +1,173 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "minelite-26.3",
+      "name": "MineLite Server (26.3)",
+      "description": "Nejnovější Wilderness Bound (26.3)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "26.3",
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": []
+    },
+    {
+      "id": "minelite-26.2",
+      "name": "MineLite 26.2 (Chaos Cubed)",
+      "description": "Minecraft 26.2",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "26.2",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-26.1",
+      "name": "MineLite 26.1 (Tiny Takeover)",
+      "description": "Minecraft 26.1",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "26.1",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.21.11",
+      "name": "MineLite 1.21.11 (Mounts of Mayhem)",
+      "description": "Poslední verze řady 1.21 (1.21.11)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.21.11",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.21.4",
+      "name": "MineLite 1.21.4 (Garden Awakens)",
+      "description": "Minecraft 1.21.4",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.21.4",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.21.1",
+      "name": "MineLite 1.21.1 (Tricky Trials)",
+      "description": "Minecraft 1.21.1",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.21.1",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.20.4",
+      "name": "MineLite 1.20.4",
+      "description": "Minecraft 1.20.4",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.20.4",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.20.1",
+      "name": "MineLite 1.20.1 (Trails & Tales)",
+      "description": "Legendární verze pro modpacky (1.20.1)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.20.1",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.19.4",
+      "name": "MineLite 1.19.4 (The Wild Update)",
+      "description": "Minecraft 1.19.4",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.19.4",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.18.2",
+      "name": "MineLite 1.18.2 (Caves & Cliffs)",
+      "description": "Minecraft 1.18.2",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.18.2",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.16.5",
+      "name": "MineLite 1.16.5 (Nether Update)",
+      "description": "Legendární Nether Update (1.16.5)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.16.5",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.12.2",
+      "name": "MineLite 1.12.2 (World of Color)",
+      "description": "Zlatá éra módů (1.12.2)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.12.2",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.8.9",
+      "name": "MineLite 1.8.9 (PvP Klasika)",
+      "description": "Legendární PvP verze (1.8.9)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.8.9",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "minelite-1.7.10",
+      "name": "MineLite 1.7.10 (Oldschool)",
+      "description": "Oldschool klasika (1.7.10)",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "node1.coldhost.eu:27256",
+      "minecraftVersion": "1.7.10",
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    }
+  ]
+}
