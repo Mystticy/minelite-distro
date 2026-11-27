@@ -1,12 +1,12 @@
+```json
 {
   "version": "1.0.0",
-    "rss": "",
+  "rss": "",
   "discord": {
     "clientId": "1086936373057040395",
     "smallImageText": "MineLite",
     "smallImageKey": "big"
   },
-
   "servers": [
     {
       "id": "minelite-26.3",
@@ -133,7 +133,7 @@
               "type": "Library",
               "classpath": true,
               "artifact": {
-                "size": 51939,
+                "size": 126093,
                 "url": "https://maven.org"
               }
             },
@@ -143,8 +143,8 @@
               "type": "Library",
               "classpath": true,
               "artifact": {
-                "size": 94519,
-                "url": "https://maven.org"
+                "size": 1493341,
+                "url": "https://fabricmc.net"
               }
             },
             {
@@ -159,8 +159,6 @@
             }
           ]
         }
-      ]
-
       ]
     },
     {
@@ -273,3 +271,4 @@
     }
   ]
 }
+```
