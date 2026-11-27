@@ -66,7 +66,102 @@
       "minecraftVersion": "1.21.4",
       "mainServer": false,
       "autoconnect": false,
-      "modules": []
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.16.10",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "classpath": true,
+          "artifact": {
+            "size": 1732551,
+            "MD5": "77746d1f6f51292696c9e8b827354949",
+            "url": "https://fabricmc.net"
+          },
+          "subModules": [
+            {
+              "id": "1.21.4-fabric-0.16.10",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2583,
+                "url": "https://fabricmc.net"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.4",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 673220,
+                "url": "https://fabricmc.net"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.7.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 126093,
+                "url": "https://maven.org"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.7.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 35126,
+                "url": "https://maven.org"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.7.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 73459,
+                "url": "https://maven.org"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.7.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 51939,
+                "url": "https://maven.org"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.7.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 94519,
+                "url": "https://maven.org"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.15.4+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 1493341,
+                "url": "https://fabricmc.net"
+              }
+            }
+          ]
+        }
+      ]
+
+      ]
     },
     {
       "id": "minelite-1.21.1",
